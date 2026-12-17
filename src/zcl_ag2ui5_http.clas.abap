@@ -67,7 +67,7 @@ CLASS zcl_ag2ui5_http IMPLEMENTATION.
 
     mark_own_node( abap_true ).
     zcl_ag2ui5_repo_service=>request_start( ).
-    z2ui5_cl_http_handler=>run( server ).
+    z2ui5_cl_ui5_http_handler=>run( server ).
 
   ENDMETHOD.
 

@@ -116,8 +116,6 @@ CLASS ltd_client IMPLEMENTATION.
   METHOD z2ui5_if_client~popup_destroy.
     mv_destroyed = abap_true.
   ENDMETHOD.
-  METHOD z2ui5_if_client~popup_model_update ##NEEDED.
-  ENDMETHOD.
   METHOD z2ui5_if_client~follow_up_action.
     IF val = z2ui5_if_client~cs_event-start_timer.
       mv_timer_calls = mv_timer_calls + 1.

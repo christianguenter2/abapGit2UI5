@@ -15,7 +15,7 @@ flowchart TB
 
     subgraph sap["SAP system"]
         http["ICF node /sap/bc/zabapgit2ui5<br/>ZCL_AG2UI5_HTTP"]
-        z2ui5["abap2UI5<br/>z2ui5_cl_http_handler"]
+        z2ui5["abap2UI5<br/>z2ui5_cl_ui5_http_handler"]
         apps["Apps<br/>ZCL_AG2UI5_APP_*"]
         settings["ZCL_AG2UI5_SETTINGS<br/>table ZAG2UI5_SETTING"]
         service["ZCL_AG2UI5_REPO_SERVICE<br/>plain data in and out,<br/>checks everything again"]
